@@ -1,0 +1,7 @@
+time_utc,username,source_ip,result
+09:00,j.smith,192.0.2.25,success
+09:01,a.lee,198.51.100.40,failure
+09:02,a.lee,198.51.100.40,failure
+09:03,a.lee,198.51.100.40,failure
+09:04,a.lee,198.51.100.40,success
+09:05,m.chen,192.0.2.36,success
